@@ -7,13 +7,15 @@
     * team goals conceded
     * team goals difference 
 - Longest streaks
-    * Participated in events without skipping occurrences
-    * win streak
-    * without wins
-    * streak of defeats
+    * Participated in events without skipping occurrences (matches/tournaments together)
+    * win streak (matches/tournaments separately)
+    * without wins (matches/tournaments separately)
 - Current streaks
-    * Participated in events without skipping occurrences
-    * win streak
-    * without wins
-    * streak of defeats
+    * Participated in events without skipping occurrences (matches/tournaments together)
+    * win streak (matches/tournaments separately)
+    * without wins (matches/tournaments separately)
+- Points in matches, % of wins (sorted by points of course)
+- Gold, Silver, Bronze medals, % of gold medals (sorted by gold medals)
+- Chart showing the elo history for one player
+- Table showing the events for one player (W/D/L, G/B/S)
 - 
