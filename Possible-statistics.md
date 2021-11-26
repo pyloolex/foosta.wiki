@@ -1,0 +1,4 @@
+- Elo (x) (coefficients 400 and 32)
+- Number of events participated in (x)
+- Events (x)
+- 
