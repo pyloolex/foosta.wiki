@@ -6,6 +6,8 @@
     * team goals scored
     * team goals conceded
     * team goals difference 
+    * scored goals per game average
+    * conceded goals per game average
 - Longest streaks
     * Participated in events without skipping occurrences (matches/tournaments together)
     * win streak (matches/tournaments separately)
