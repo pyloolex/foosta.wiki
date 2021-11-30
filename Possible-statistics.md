@@ -21,5 +21,5 @@
 - Chart showing the elo history for one player
 - Table showing the events for one player (W/D/L, G/S/B/nothing)
 
-- Personal stat: "When I play with him, I W/D/L | G/S/B/nothing in % cases" (7 columns, each is sortable, default - G)
+- Personal stat: "When I play with him, I W/D/L | G/S/B/nothing in % cases" (7 columns, each is sortable, default - G, +column count how many times I played with him)
 - Personal stat: "When I W/D/L | G/S/B/nothing, he is in my team in % cases" (7 columns, sortable, default - G)
